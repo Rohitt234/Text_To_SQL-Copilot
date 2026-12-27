@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pandas
+openpyxl
+python-multipart
+python-dotenv
+pydantic-settings
+sqlglot
+httpx2>=2.0.0
