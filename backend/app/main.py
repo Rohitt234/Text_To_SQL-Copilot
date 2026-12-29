@@ -7,7 +7,7 @@ settings = get_settings()
 
 app = FastAPI(
     title=settings.app_name,
-    version=settings.api_version
+    version=settings.api_version,
 )
 
 
